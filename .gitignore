@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Dataset
+UCI HAR Dataset/
+
+# Trained models / artifacts
+*.pkl
+
+# IDE
+.vscode/
